@@ -16,8 +16,8 @@ let package = Package(
     .binaryTarget(
       name: "AdSurgeIntegrationAssistant",
       url:
-        "https://github.com/ODCFrontend/adsurge-integration-assistant-ios/releases/download/2.0.200/AdSurgeIntegrationAssistant.zip",
-      checksum: "f8a1a5658566c58ab11275d22789ef0edd2dbe63a41073177582870521ab4535"
+        "https://github.com/ODCFrontend/adsurge-integration-assistant-ios/releases/download/2.1.0/AdSurgeIntegrationAssistant.zip",
+      checksum: "b908cddd8763214dacdb984085a7a6ca06b35f6431e58b5447ebc438d251cc55"
     )
   ]
 )
